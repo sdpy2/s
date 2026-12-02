@@ -1,0 +1,27 @@
+{
+  "name": "CBT SEKOLAH DASAR",
+  "short_name": "CBT SD",
+  "description": "Computer Based Test SD Negeri 02 Sungai Pinyuh",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8FFF9",
+  "theme_color": "#0b5ed7",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
